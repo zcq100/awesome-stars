@@ -920,6 +920,7 @@
 
 ## esp32 
 
+- [momoq/open-hardware-bom](https://github.com/momoq/open-hardware-bom) - Open-source hardware parts price index (Taobao-verified) + AI DIY project BOMs — ESP32, Raspberry Pi, sensors
 - [hone1er/orbitscan-studio](https://github.com/hone1er/orbitscan-studio) - Open-source single-iPhone millimeter 3D scanner, CAD-verified motorized AutoRig hardware (WIP), universal Mesh-to-CAD MCP tools, and multi-provider AI/CAD connector.
 - [78/xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) - An MCP-based chatbot | 一个基于MCP的聊天机器人
 - [nodemcu/nodemcu-firmware](https://github.com/nodemcu/nodemcu-firmware) - Lua based interactive firmware for ESP8266, ESP8285 and ESP32
@@ -2188,6 +2189,7 @@
 
 ## raspberry-pi 
 
+- [momoq/open-hardware-bom](https://github.com/momoq/open-hardware-bom) - Open-source hardware parts price index (Taobao-verified) + AI DIY project BOMs — ESP32, Raspberry Pi, sensors
 - [pikvm/pikvm](https://github.com/pikvm/pikvm) - Open and inexpensive DIY IP-KVM based on Raspberry Pi
 - [timothymiller/cloudflare-ddns](https://github.com/timothymiller/cloudflare-ddns) - 🦀 Rust based dynamic DNS (DDNS) updater for Cloudflare
 - [RetroPie/RetroPie-Setup](https://github.com/RetroPie/RetroPie-Setup) - Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores
@@ -2262,6 +2264,7 @@
 
 ## rust 
 
+- [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only th
 - [cmzy/geetree](https://github.com/cmzy/geetree) - GeeTree — The professional Git client, rendered on the GPU.Built for very large repositories. Millions of commits, open in a second.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
@@ -2572,6 +2575,7 @@
 
 ## vpn 
 
+- [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only th
 - [yix/wg-busy](https://github.com/yix/wg-busy) - Simple wire-guard UI
 - [WGDashboard/WGDashboard](https://github.com/WGDashboard/WGDashboard) - Simple dashboard for WireGuard VPN written in Python & Vue.js
 - [netbirdio/netbird](https://github.com/netbirdio/netbird) - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
@@ -2633,6 +2637,7 @@
 
 ## windows 
 
+- [Piwqust/BoltTorrent](https://github.com/Piwqust/BoltTorrent) - A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only th
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 - [cmzy/geetree](https://github.com/cmzy/geetree) - GeeTree — The professional Git client, rendered on the GPU.Built for very large repositories. Millions of commits, open in a second.
 - [Ray-lea/Argus](https://github.com/Ray-lea/Argus) - 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
